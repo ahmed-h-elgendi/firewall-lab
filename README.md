@@ -1,4 +1,4 @@
-# Firewall Lab — FortiGate and Sophos in Series (Practical Exam Project)
+# Firewall Lab: FortiGate and Sophos in Series (Practical Exam Project)
 
 Practical exam project from the IT Gate Academy firewall course: two firewalls protecting two sites joined over a WAN link, with a DMZ web server, a site-to-site VPN between the firewalls, and policy work covering web filtering, application control and antivirus.
 
